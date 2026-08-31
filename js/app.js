@@ -24,29 +24,31 @@ class ProductRenderer {
     container.innerHTML = products.map(product => this.#createProductCardHTML(product)).join('');
   }
 
-  #createProductCardHTML(product) {
+ #createProductCardHTML(product) {
     return `
-      <div class="row product-item" data-id="${product.id}" style="margin-bottom: 20px;">
-          <div class="col-xs-6">
-              <div class="categoryProductImage">
-                  <img src="${product.image}" alt="${product.name}" class="img-responsive">
+      <div class="product-card product-item" data-id="${product.id}">
+          <div class="row">
+              <div class="col-xs-5 col-sm-4">
+                  <div class="categoryProductImage">
+                      <img src="${product.image}" alt="${product.name}" class="img-responsive">
+                  </div>
+              </div>
+              <div class="col-xs-7 col-sm-8">
+                  <div class="categoryProductInfoTitle">${product.name}</div>
+                  <div class="product-meta-tags">
+                      ${product.cbd !== "0%" ? `<span class="badge-cbd">CBD ${product.cbd}</span>` : ''}
+                      ${product.thc !== "0.0%" ? `<span class="badge-cbd" style="background:#fff3e0; color:#e65100;">THC ${product.thc}</span>` : ''}
+                  </div>
+                  <div class="categoryProductDescription">${product.description}</div>
               </div>
           </div>
-          <div class="col-xs-6">
-              <div class="categoryProductInfo">
-                  <div class="categoryProductInfoTitle"><strong>${product.name}</strong></div>
-                  <br />
-                  <div class="categoryProductDescription">${product.description}</div>
-                  <br />
-                  <div class="categoryProductPrice"><strong>${product.price} ${product.unit}</strong></div>
-                  <hr />
-                  <div class="categoryIcons">
-                      <a href="#" class="btn-add-cart" data-id="${product.id}" title="Pridať do košíka">
-                          <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
-                      </a>
-                      <a href="#"><span class="glyphicon glyphicon-star-empty" aria-hidden="true"></span></a>
-                      <a href="#"><span class="glyphicon glyphicon-zoom-in" aria-hidden="true"></span></a>
-                  </div>
+          <div class="product-card-footer">
+              <div class="categoryProductPrice">${product.price} ${product.unit}</div>
+              <div class="categoryIcons">
+                  <a href="#" class="btn-add-cart" data-id="${product.id}" title="Pridať do košíka">
+                      <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                      <span>Kúpiť</span>
+                  </a>
               </div>
           </div>
       </div>
