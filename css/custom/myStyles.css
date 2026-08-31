@@ -1,0 +1,590 @@
+/********** General **********/
+
+body {
+    font-family: 'Ubuntu', sans-serif;
+    color: #393641;
+}
+
+/* Set links color and decoration */
+a, a:link {
+    color: #393641;
+    text-decoration: none;
+    outline: 0; 
+}
+
+a:hover,
+a:focus,
+.dropdown.open > a:first-child {
+    color: #7a5656;
+    text-decoration: none;
+}
+
+/* Fix radius of dropdown menu */
+.dropdown.menu {
+    border-radius: 0;
+}
+
+/* Glyphicons color */
+.glyphicon {
+    color: #7a5656;
+}
+
+/* Fix btn colors and radius */
+.btn {
+    border-radius: 0;
+}
+
+.btn:hover,
+.btn:focus {
+    border: 1px solid #7a5656;
+    background-color: #7a5656;
+    color: #fff;
+}
+
+.scrollSection {
+    padding-top: 51px;
+}
+
+/********** Menu and top menu styles **********/
+
+/* Fix header bg to white */
+.navbar-default {
+    background-color: #fff;
+}
+
+.navbar-brand > img {
+    position: relative;
+    top: -23px;
+}
+
+.navbar-default .navbar-nav > .active > a {
+    background-color: #7a5656 !important;
+    color: #fff !important;
+}
+
+#topMenu a {
+    font-size: smaller;
+    cursor: pointer;
+}
+
+#topMenu {
+    position: relative;
+    border-bottom: 1px solid #bbb;
+    padding-bottom: 10px;
+    margin-bottom: 26px;
+}
+
+.navbar {
+    padding: 25px 0;
+    -webkit-transition: padding .3s;
+    -moz-transition: padding .3s;
+    transition: padding .3s;
+}
+
+/* Disable top menu of is shrinked */
+.cbp-af-header-shrink {
+    padding: 10px 0;
+}
+
+.cbp-af-header-shrink #topMenu {
+    display: none;
+}
+
+/********** Header/slider styles **********/
+
+/* Slider section fix padding */
+#slider {
+    margin-top: 157px;
+}
+
+#slider .btn {
+    padding: 8px 30px;
+}
+
+#slider h3 {
+    margin-top: 60px;
+    font-family: 'Kalam', cursive;
+    font-size: 34px;
+    color: #4f4f4f;
+}
+
+#slider h2 {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 58px;
+    color: #4f4f4f;
+}
+
+#slider hr {
+    margin-top: 20px;
+    border: none;
+    width: 50px;
+    height: 4px;
+    background-color: #7a5656;
+}
+
+#slider p, #slider button {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.carousel-indicators li {
+    display: inline-block;
+    border: 1px solid #bbb;
+    background-color: #bbb;
+}
+
+.carousel-indicators .active {
+    display: inline-block;
+    border: 1px solid #7a5656;
+    background-color: #7a5656;
+}
+
+/********** Garancy styles **********/
+
+.top3BlocksItem {
+    background-color: #f9f9f9;
+    padding: 15px 10px;
+}
+
+.top3BlocksItem span {
+    font-size: 2em;
+}
+
+.top3BlocksItemTitle {
+    font-size: 1.5em;
+    text-transform: uppercase;
+    margin: 7px 0;
+}
+
+.top3BlocksItemDescription {
+    color: gray;
+}
+
+/********** Top selling product styles **********/
+
+.sectionDivider {
+    border-top: 3px solid #eee;
+    text-align: center;
+    margin: 35px 45px 15px 45px;
+}
+
+.sectionDivider h2 {
+    background-color: #fff;
+    position: relative;
+    top: -20px;
+    display: inline;
+    padding: 0 20px;
+}
+
+#topSellingProductsCarousel .carousel-inner {
+    background-color: #fff;
+}
+
+#topSellingProductsCarousel a.carousel-control {
+    display: none;
+    width: auto;
+}
+
+#topSellingProductsCarousel:hover a.carousel-control,
+#topSellingProductsCarousel:focus a.carousel-control {
+    display: block;
+}
+
+#topSellingProductsCarousel .carousel-control.left {
+    left: 20px;
+    z-index: 2;
+}
+
+#topSellingProductsCarousel .carousel-control.right {
+    right: 20px;
+    z-index: 2;
+}
+
+#topSellingProductsCarousel img {
+    margin: auto;
+}
+
+#topSellingProductsCarousel .item .col-sm-4 > div {
+    -webkit-transition: all .4s ease-in-out;
+    -moz-transition: all .4s ease-in-out;
+    -o-transition: all .4s ease-in-out;
+    -ms-transition: all .4s ease-in-out;
+    transition: all .4s ease-in-out;
+    margin: 50px;
+}
+
+#topSellingProductsCarousel .item .col-sm-4:hover > div {
+    -webkit-transform: scale(1.6); 
+    -moz-transform: scale(1.6);
+    -o-transform: scale(1.6);
+    transform: scale(1.6);
+}
+
+#topSellingProductsCarousel .item div.description {
+    display: none;
+    position: absolute;
+    width: 100%;
+    bottom: 115px;
+    font-size: 16px;
+    text-align: center;
+    vertical-align: middle; 
+}
+
+#topSellingProductsCarousel .item .col-sm-4:hover div.description {
+    display: block;
+}
+
+#topSellingProductsCarousel .item div.description div {
+    background-color: #fff;
+    margin: 0 auto;
+    padding: 10px 5px 12px 5px;
+}
+
+#topSellingProductsCarousel .item div.description div > .glyphicon {
+    top: 4px;
+}
+
+#topSellingProductsCarousel .item .col-sm-4:hover,
+#topSellingProductsCarousel .item .col-sm-4:focus {
+    z-index: 1;
+}
+
+/********** Middle slogan styles **********/
+
+.middleSloganBg {
+    background-image: url('../../images/middleSloganBg.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.middleSloganBg h1 {
+    color: #fff;
+    text-align: center;
+    letter-spacing: 3px;
+    text-shadow: 1px 1px 3px #393641, 0 0 1em #5bac82, 0 0 0.2em #5bac82;
+    padding: 0 10px;
+}
+
+/********** Category styles **********/
+
+#category {
+    font-family: 'Poppins', sans-serif;
+}
+
+#category .categoriesTitle {
+    margin-top: 30px;
+    border-width: 3px 0 0;
+    border-color: #eee;
+    border-style: solid;
+}
+
+#category h3 {
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-top: 0;
+    padding-right: 10px;
+    position: relative;
+    background-color: #fff;
+    top: -14px;
+    display: inline-block;
+    text-align: left;
+}
+
+#category .categoryProductImage {
+    margin-bottom: 15px;
+}
+
+#category .categoryProductInfoTitle {
+    border-bottom: 1px solid #000;
+    background-color: #f6f6f6;
+    padding: 10px 5px 0 5px;
+}
+
+#category .categoryProductInfo {
+    margin-bottom: 5px;
+}
+
+#category .categoryProductDescription {
+    font-size: 11px;
+}
+
+#category .categoryProductPrice, #category .categoryIcons {
+    text-align: center;
+}
+
+.categoryIcons span {
+    width: 30px;
+    height: 30px;
+    padding-top: 9px;
+    background-color: #eee;
+    color: #000;
+}
+
+.categoryIcons span:hover,
+.categoryIcons span:focus {
+    color: #7a5656;
+}
+
+/********** Reference styles **********/
+
+#wroteAboutUs img {
+    position: absolute;
+    left: 50%;
+    width: 100px;
+    margin-left: -50px;
+    top: -49px;
+}
+
+#wroteAboutUs .carousel-inner {
+    overflow: visible; /* show image out of carousel */
+}
+
+#wroteAboutUs {
+    margin-top: 61px;
+}
+
+#wroteAboutUs blockquote {
+    padding: 60px 25px 75px 25px;
+    font-style: italic;
+    text-align: center;
+    background-color: #f6f6f6;
+}
+
+#wroteAboutUs p {
+    color: gray;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/********** Contact styles **********/
+
+#footerTop {
+    position: relative;
+    background-color: #232323;
+    padding: 80px 0;
+}
+
+#scrollToTop {
+    position: absolute;
+    top: -24px;
+    font-size: 20px;
+    left: 50%;
+    margin-left: -24px;
+    background-color: #fff;
+    border-radius: 90%;
+    box-shadow: 0 0 3px #666666;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+}
+
+#scrollToTop span {
+    width: 33px;
+    height: 34px;
+    line-height: 34px;
+    top: 2px;
+    left: 16px;
+}
+
+#footerTop p {
+    margin-top: 5px;
+    color: #bbb;
+    text-align: center;
+}
+
+#footerTop .input-group-addon {
+    border-radius: 0;
+}
+
+#footerBottom {
+    color: #bbb;
+    background-color: #191919;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#footerBottom ul {
+    border-bottom: 0;
+    margin-bottom: 2px;
+}
+
+#footerBottom a {
+    background-color: transparent;
+    border: 0;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+#footerBottom li {
+    float: none;
+    display: inline-block;
+}
+
+#footerBottom p {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+ .modal-content, .alert-success {
+     border-radius: 0;
+ }
+
+/********** Media queries **********/
+
+@media (max-width: 1225px) {
+    /* Header/slider styles */
+
+    #slider h3 {
+        font-size: 24px;
+    }
+
+    #slider h2 {
+        font-size: 48px;
+    }
+
+    #slider p, #slider button {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1200px) {
+    /* Top selling product styles */
+
+    #topSellingProductsCarousel .item div.description {
+        bottom: 105px;
+    }
+}
+
+@media (max-width: 1040px) {
+    /* Header/slider styles */
+
+    #slider {
+        height: 422px;
+        overflow: hidden;
+    }
+
+    #slider img {
+        position: absolute;
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .carousel-inner {
+        overflow: visible;
+    }
+
+    .animate__zoomInDown {
+        top: 60px;
+    }
+
+    .animate__rotateInUpLeft {
+        top: 60px;
+    }
+}
+
+@media (max-width: 1000px) {
+    /* Header/slider styles */
+
+    .animate__rotateInUpLeft {
+        top: 100px;
+    }
+}
+
+@media (max-width: 991px) {
+    #topSellingProductsCarousel .item div.description {
+        bottom: 61px;
+        font-size: 12px;
+    }
+
+    #topSellingProductsCarousel .item div.description div > .glyphicon {
+        top: 3px;
+    }
+
+}
+
+@media (max-width: 880px) {
+    /* Header/slider styles */
+
+    #slider {
+        height: 380px;
+    }
+
+    #slider h3 {
+        margin-top: 40px;
+        font-size: 20px;
+    }
+
+    #slider h2 {
+        margin-top: 10px;
+        font-size: 44px;
+    }
+
+    #slider p, #slider button {
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    .animate__rotateInUpLeft {
+        top: 92px;
+    }
+}
+
+@media (max-width: 770px) {
+    /* Header/slider styles */
+
+    #slider {
+        overflow: auto;
+    }
+
+    .carousel-inner {
+        overflow: hidden;
+    }
+
+    #slider img {
+        display: none;
+    }
+
+    #slider h3, #slider h2, #slider p {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    #topSellingProductsCarousel .item div.description {
+        bottom: 120px;
+        font-size: 16px; 
+    }
+}
+
+@media (max-width: 394px) {
+    #slider p {
+        display: none;
+    }
+
+    .sectionDivider {
+        border-top: none;
+    }
+}
+
+@media (max-width: 360px) {
+    /* Header/slider styles */
+
+    #slider h3 {
+        font-size: 18px;
+    }
+
+    #slider h2 {
+        margin-top: 10px;
+        font-size: 40px;
+    }
+
+    #slider button {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+}

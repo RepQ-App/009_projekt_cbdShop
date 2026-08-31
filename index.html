@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+        <title>CBD Shop</title>
+
+        <!-- Bootstrap -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Animate.css -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,800;1,300;1,800&display=swap" rel="stylesheet">
+
+        <!-- Custom styles -->
+        <link rel="stylesheet" href="css/custom/myStyles.css">
+
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    </head>
+
+    <body id="page-top">
+        <nav class="navbar navbar-default navbar-fixed-top cbp-af-header">
+            <div class="container">
+                <div id="topMenu" class="row hidden-xs">
+                    <div class="col-sm-6">
+                        <div class="dropdown">
+                            <a class="dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                Slovenčina
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                                <li><a href="#">Angličtina</a></li>
+                                <li><a href="#">Nemčina</a></li>
+                            </ul>
+                            |
+                            <a href="mailto:info@cbdshop.sk"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> info@cbdshop.sk </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 text-right">
+                        <a href="#"><span class="glyphicon glyphicon-off" aria-hidden="true"></span> Prihlásenie</a>
+                        |
+                        <a href="#"><span class="glyphicon glyphicon-user" aria-hidden="true"></span> Registrácia</a>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <!-- Brand and toggle get grouped for better mobile display -->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle collapsed btn" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand page-scroll" href="#page-top">
+                            <img src="images/logo.png" alt="Logo" class="img-responsive" width="120"/>
+                        </a>
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="active"><a href="#page-top" class="page-scroll hidden-xs">Domov</a></li>
+                            <li><a href="#garancy" class="page-scroll">Garancia</a></li>
+                            <li><a href="#topSellingProducts" class="page-scroll">Top produkty</a></li>
+                            <li><a href="#category" class="page-scroll">Kategórie</a></li>
+                            <li><a href="#reference" class="page-scroll">Referencie</a></li>
+                            <li><a href="#contact" class="page-scroll">Kontakt</a></li>
+                        </ul>
+                    </div><!-- /.navbar-collapse -->
+                </div>
+            </div><!-- /.container-fluid -->
+        </nav>
+
+        <main>
+            <header>
+                <div class="container-fluid">
+                    <div class="row">
+                        <div id="slider" class="carousel slide hidder-xs" data-ride="carousel">
+                            <!-- Indicators -->
+                            <ol class="carousel-indicators">
+                                <li data-target="#slider" data-slide-to="0" class="active"></li>
+                                <li data-target="#slider" data-slide-to="1"></li>
+                            </ol>
+
+                            <!-- Wrapper for slides -->
+                            <div class="carousel-inner" role="listbox">
+                                <div class="item active">
+                                    <div class="row">
+                                        <div class="col-sm-5 col-sm-offset-1 text-center">
+                                            <h3 class="animate__animated animate__bounceInDown">CBD produkty najvyššej kvality</h3>
+                                            <h2 class="animate__animated animate__bounceInDown">LOCAL GROWERS &amp; PRODUCERS</h2>
+                                            <hr>
+                                            <p class="animate__animated animate__bounceInLeft">Podpora domáceho trhu s globálnym dosahom</p>
+                                            <button class="btn btn-default">zobraziť</button>
+                                        </div>
+                                        
+                                        <div class="col-sm-5">
+                                            <img src="images/slider-1.jpg" alt="Slider-1"  class="animate__animated animate__zoomInDown">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="row">
+                                        <div class="col-sm-4 col-sm-offset-1">
+                                            <img src="images/slider-22.jpg" alt="Slider-2"  class="animate__animated animate__rotateInUpLeft">
+                                        </div>
+
+                                        <div class="col-sm-6 text-center">
+                                            <h3 class="animate__animated animate__bounceInDown">CBD olej 25%</h3>
+                                            <h2 class="animate__animated animate__bounceInDown">FULL SPECTRUM</h2>
+                                            <hr>
+                                            <p class="animate__animated animate__bounceInLeft">Tento CBD olej od lokálneho producenta obsahuje v 10ml objeme 2500mg CBD a k tomu ďalšie kanabinoidy.</p>
+                                            <button class="btn btn-default">zobraziť</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <!-- Controls -->
+                            <a class="left carousel-control" href="#slider" role="button" data-slide="prev">
+                                <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                                <span class="sr-only">Predošlý</span>
+                            </a>
+                            <a class="right carousel-control" href="#slider" role="button" data-slide="next">
+                                <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                                <span class="sr-only">Ďalší</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section id="garancy" class="scrollSection">
+                <div class="container text-center">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="top3BlocksItem">
+                                <span class="glyphicon glyphicon-send" aria-hidden="true"></span>
+                                <div class="top3BlocksItemTitle">Doprava zadarmo</div>
+                                <div class="top3BlocksItemDescription">Za nákup nad 49,- &euro; máte dopravu zadarmo.</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="top3BlocksItem">
+                                <span class="glyphicon glyphicon-piggy-bank" aria-hidden="true"></span>
+                                <div class="top3BlocksItemTitle">Vrátenie peňazí</div>
+                                <div class="top3BlocksItemDescription">Garancia vrátenia peňazí bez udania dôvodu.</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="top3BlocksItem">
+                                <span class="glyphicon glyphicon-time" aria-hidden="true"></span>
+                                <div class="top3BlocksItemTitle">Dodanie do 24h</div>
+                                <div class="top3BlocksItemDescription">Tovar máte na nasledujúci pracovný deň.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="topSellingProducts" class="scrollSection">
+                <div class="container">
+                    <div class="row">
+                        <div class="sectionDivider">
+                            <h2>TOP PRODUKTY</h2>
+                        </div>
+
+                        <div id="topSellingProductsCarousel" class="carousel slide" data-ride="carousel" data-interval="5000">
+                            <!-- Wrapper for slides -->
+                            <div class="carousel-inner" role="listbox">
+                                <div class="item active">
+                                    <div class="row">
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-1.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-2.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-3.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="row">
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-4.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-5.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div>
+                                                <img src="images/topSellingProducts/slide-6.jpg" alt="Slider" class="img-responsive" />
+                                                <div class="description">
+                                                    <div class="animated bounceInUp">
+                                                        <span class="glyphicon glyphicon-heart" aria-hidden="true"></span> |
+                                                        <span class="glyphicon glyphicon-tag" aria-hidden="true"></span> | 
+                                                        <span class="glyphicon glyphicon-shopping-cart" aria-hidden="true"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <!-- Controls -->
+                            <a class="left carousel-control" href="#topSellingProductsCarousel" role="button" data-slide="prev">
+                                <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                                <span class="sr-only">Predošlý</span>
+                            </a>
+                            <a class="right carousel-control" href="#topSellingProductsCarousel" role="button" data-slide="next">
+                                <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                                <span class="sr-only">Ďalší</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="middleSlogan" class="scrollSection">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="middleSloganBg">
+                            <h1>KONOPE - zdravie z PRÍRODY</h1>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="category" class="scrollSection">
+                <div class="container">
+                    <div class="row">
+                        <!-- Novinky -->
+                        <div class="col-md-4">
+                            <div class="categoriesTitle">
+                                <h3>Novinky</h3>
+                            </div>
+                            <div id="products-novinky"></div>
+                        </div>
+
+                        <!-- Akcie -->
+                        <div class="col-md-4">
+                            <div class="categoriesTitle">
+                                <h3>Akcie</h3>
+                            </div>
+                            <div id="products-akcie"></div>
+                        </div>
+
+                        <!-- Výpredaj -->
+                        <div class="col-md-4">
+                            <div class="categoriesTitle">
+                                <h3>Výpredaj</h3>
+                            </div>
+                            <div id="products-vypredaj"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reference" class="scrollSection">
+                <div class="container">
+                    <div class="row">
+                        <div id="wroteAboutUs" class="carousel slide" data-ride="carousel">
+                            <ol class="carousel-indicators">
+                                <li data-target="#wroteAboutUs" data-slide-to="0" class="active"></li>
+                                <li data-target="#wroteAboutUs" data-slide-to="1"></li>
+                                <li data-target="#wroteAboutUs" data-slide-to="2"></li>
+                            </ol>
+                        
+                            <div class="carousel-inner" role="listbox">
+                                <div class="item active">
+                                    <img src="images/wroteAboutUs/1.png" alt="Referencia" class="img-circle" width="100" />
+                                    <blockquote>
+                                        <p>Vďaka stránke CBD Shop som našla prírodné možnosti liečby mojich problémov. V práci aj doma už môžem fungovať naplno.</p>
+                                        <small>by <cite>Miriam</cite></small>
+                                    </blockquote>
+                                </div>
+                                <div class="item">
+                                    <img src="images/wroteAboutUs/2.png" alt="Referencia" class="img-circle" width="100" />
+                                    <blockquote>
+                                        <p>Mám rada eshopy s CBD produktami a CBD Shop ma presvedčil o svojich kvalitách vďaka rýchlemu dodaniu a skvelému sortimentu od lokálnych výrobcov.</p>
+                                        <small>by <cite>Elizabeth</cite></small>
+                                    </blockquote>
+                                </div>
+                                <div class="item">
+                                    <img src="images/wroteAboutUs/3.png" alt="Referencia" class="img-circle" width="100" />
+                                    <blockquote>
+                                        <p>Kamarátka mi odporúčila túto stránku a som jej za to vďačná lebo som tu našla produkty, ktoré som dlho hľadala u iných predajcov.</p>
+                                        <small>by <cite>Rachel</cite></small>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="contact" class="scrollSection">
+            <div class="container">
+                <div id="footerTop" class="row">
+                    <a id="scrollToTop" class="page-scroll" href="#page-top">
+                        <span class="glyphicon glyphicon-chevron-up" aria-hidden="true"></span>
+                    </a>
+                    <img src="images/logo-gray.png" alt="Logo" class="img-responsive" style="margin: auto;">
+                    <p>
+                        CBD Shop, ul. Rybárská 244, 842 10 Banská Bystrica, Slovensko, EÚ<br />
+                        + 421 983 108 216, info@cbdshop.sk
+                    </p>
+                    <div class="input-group col-md-4 col-md-offset-4 col-xs-8 col-xs-offset-2">
+                        <span class="input-group-addon">
+                            <span class="glyphicon glyphicon-envelope" aria-hidden="true"></span>
+                        </span>
+                        <input type="text" class="form-control" placeholder="Prihlásenie na odber noviniek..." />
+                        <span class="input-group-btn">
+                            <button class="btn btn-default" data-toggle="modal" data-target="#mySubscriptionModal">Prihlásiť!</button>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="footerBottom" class="row">
+                    <div>
+                        <ul class="nav nav-tabs" role="tablist">
+                            <li role="presentation" class="active"><a href="#tab1" aria-controls="home" role="tab" data-toggle="tab">O nás</a></li>
+                            <li role="presentation"><a href="#tab2" aria-controls="profile" role="tab" data-toggle="tab">História</a></li>
+                            <li role="presentation"><a href="#tab3" aria-controls="profile" role="tab" data-toggle="tab">Záruka</a></li>
+                            <li role="presentation"><a href="#tab4" aria-controls="profile" role="tab" data-toggle="tab">Kariéra</a></li>
+                            <li role="presentation"><a href="#tab5" aria-controls="profile" role="tab" data-toggle="tab">Spolupráca</a></li>
+                        </ul>
+  
+                        <div class="tab-content">
+                            <div role="tabpanel" class="tab-pane active" id="tab1">
+                                Sme kreatívna firma zaoberajúca sa prírodnými konopnými produktami, ktoré skvalitňujú životy ľuďom s rozličnými zdravotnými obmedzeniami.
+                            </div>
+                            <div role="tabpanel" class="tab-pane" id="tab2">
+                                Na trhu pôsobíme už 8 rokov. Začali sme ako malá rodinná firma, ale dnes už zamestnávame 1000 ľudí po celom svete.
+                            </div>
+                            <div role="tabpanel" class="tab-pane" id="tab3">
+                                Vážime si našich zákazníkov a preto Vám prinášame exkluzívnu ponuku vrátenia nepoužitého tovaru bez udania dôvodu až do 30 dní od nákupu.
+                            </div>
+                            <div role="tabpanel" class="tab-pane" id="tab4">
+                                Ak hľadáte zamestnanie a baví Vás konopný priemysel, tak nám zašlite životopis na e-mail <a href="mailto:job@cbdshop.sk">job@cbdshop.sk</a>
+                            </div>
+                            <div role="tabpanel" class="tab-pane" id="tab5">
+                                Naša distribučná sieť je po celom Slovensku a sme otvorení spolupráci s firmami alebo živnostníkmi podobného zamerania. Volajte + 421 983 108 216.
+                            </div>
+                        </div>
+  
+                        <hr>
+                        <p>&copy; 2026 CBD Shop</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Modal -->
+        <div id="mySubscriptionModal" class="modal fade" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                        <h4 class="modal-title">Potvrdenie</h4>
+                    </div>
+                    <div class="modal-body">
+                        <div class="alert alert-success alert-dismissible" role="alert">
+                            <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                            <strong>Ďakujeme!</strong> Váš e-mail sme prijali na odber noviniek.
+                        </div>
+                        <p>V prípade, že si už nebudete želať odoberať novinky, tak ich odber si môžete vypnúť v administrácii.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">Zavrieť</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vendor Skripty -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/vendors/classie.js"></script>
+        <script src="js/vendors/cbpAnimatedHeader.js"></script>
+        <script src="js/vendors/jquery.easing.1.3.js"></script>
+        <script src="js/custom/mySripts.js"></script>
+
+        <!-- Hlavný JS modul (OOP renderer a logiky) -->
+        <script type="module" src="js/app.js"></script>
+    </body>
+</html>
